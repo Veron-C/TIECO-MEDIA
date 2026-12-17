@@ -1,5 +1,6 @@
 # Media and raw production footage (kept locally in media library)
 *.mp4
+!videos/*.mp4
 *.mov
 *.af
 COLOURS OF AUTUMN 1080p.png
